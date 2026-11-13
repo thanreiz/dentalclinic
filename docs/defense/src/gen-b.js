@@ -77,7 +77,7 @@ const PROOF = [ // Appendix B figures
   [['live-book.png', 'Figure B.2 Online Booking Request Form'], ['msg-chat.png', 'Figure B.15 Messenger Booking Conversation'], ['06-requests.png', 'Figure B.6 Pending Online Requests']],
   [['02-dashboard-dentist.png', 'Figure B.1 Schedule Dashboard'], ['02b-dashboard-chair.png', 'Figure B.5 Schedule Dashboard by Chair']],
   [['03-patient-record.png', 'Figure B.3 Patient Record Page'], ['03b-patients-list.png', 'Figure B.11 Patient List']],
-  [['08-request-detail.png', 'Figure B.7 Pending Request with Chair Picker, Confirm, and Decline'], ['msg-confirm.png', 'Figure B.15 Messenger confirmation'], [null, 'Email confirmation and reminder (add screenshot)']],
+  [['08-request-detail.png', 'Figure B.7 Pending Request with Chair Picker, Confirm, and Decline'], ['msg-confirm.png', 'Figure B.15 Messenger confirmation'], ['email-confirm.png', 'Confirmation email sent by the system']],
   [['04-reports.png', 'Figure B.12 Attendance Reports, October 2026'], ['10-appointments-list.png', 'Figure B.9 All Appointments with Channel and Status Filters']],
 ];
 const CONC = [ // Section 4.2, verbatim per objective
