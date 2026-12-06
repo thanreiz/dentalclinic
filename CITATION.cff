@@ -6,9 +6,15 @@ license: MIT
 repository-code: "https://github.com/thanreiz/dentalclinic"
 url: "https://molarandco.vercel.app"
 authors:
+  - family-names: Baltazar
+    given-names: Ethan Dreiz
+    affiliation: "Pamantasan ng Lungsod ng Maynila (University of the City of Manila)"
   - family-names: Gusto
     given-names: Leeian Zedric
+    affiliation: "Pamantasan ng Lungsod ng Maynila (University of the City of Manila)"
   - family-names: Intes
     given-names: Ludivic Rhiane
+    affiliation: "Pamantasan ng Lungsod ng Maynila (University of the City of Manila)"
   - family-names: Leal
     given-names: Wayne
+    affiliation: "Pamantasan ng Lungsod ng Maynila (University of the City of Manila)"

@@ -6,9 +6,22 @@
   "version": "1.0.0",
   "language": "eng",
   "creators": [
-    { "name": "Gusto, Leeian Zedric" },
-    { "name": "Intes, Ludivic Rhiane" },
-    { "name": "Leal, Wayne" }
+    {
+      "name": "Baltazar, Ethan Dreiz",
+      "affiliation": "Pamantasan ng Lungsod ng Maynila (University of the City of Manila)"
+    },
+    {
+      "name": "Gusto, Leeian Zedric",
+      "affiliation": "Pamantasan ng Lungsod ng Maynila (University of the City of Manila)"
+    },
+    {
+      "name": "Intes, Ludivic Rhiane",
+      "affiliation": "Pamantasan ng Lungsod ng Maynila (University of the City of Manila)"
+    },
+    {
+      "name": "Leal, Wayne",
+      "affiliation": "Pamantasan ng Lungsod ng Maynila (University of the City of Manila)"
+    }
   ],
   "keywords": [
     "dental clinic",
