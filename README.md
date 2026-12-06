@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24897941.svg)](https://doi.org/10.5281/zenodo.24897941)
 
-Paper: [A Web-Based Appointment Scheduling and Attendance Tracking System for a Small Dental Clinic](https://doi.org/10.5281/zenodo.24898334) (Zenodo, 2026)
+Paper: [A Web-Based Appointment Scheduling and Attendance Tracking System for a Small Dental Clinic](https://doi.org/10.5281/zenodo.24898334) (Zenodo, 2026) · [ResearchGate](https://www.researchgate.net/publication/418888503_A_Web-Based_Appointment_Scheduling_and_Attendance_Tracking_System_for_a_Small_Dental_Clinic)
 
 <p align="center">
   <img src="public/brand/molar-co-lockup-light.svg" alt="Molar & Co. logo" width="220" />
