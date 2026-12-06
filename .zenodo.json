@@ -38,6 +38,11 @@
       "identifier": "https://github.com/thanreiz/dentalclinic",
       "relation": "isSupplementTo",
       "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.24898334",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
     }
   ]
 }
