@@ -1,0 +1,42 @@
+{
+  "title": "Molar & Co.: Appointment Scheduling and Attendance Tracking for a Small Dental Clinic",
+  "description": "<p>Web application for appointment scheduling and attendance tracking at a small dental clinic. Patients request visits online (for themselves or someone else); staff confirm, reschedule, record attendance and export reports to Excel and CSV. Built with Next.js 15, React 19, TypeScript and MySQL 8, with unit, integration and end-to-end tests.</p><p>Live demo: <a href=\"https://molarandco.vercel.app\">https://molarandco.vercel.app</a></p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "1.0.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Baltazar, Ethan Dreiz",
+      "affiliation": "Pamantasan ng Lungsod ng Maynila (University of the City of Manila)"
+    },
+    {
+      "name": "Gusto, Leeian Zedric",
+      "affiliation": "Pamantasan ng Lungsod ng Maynila (University of the City of Manila)"
+    },
+    {
+      "name": "Intes, Ludivic Rhiane",
+      "affiliation": "Pamantasan ng Lungsod ng Maynila (University of the City of Manila)"
+    },
+    {
+      "name": "Leal, Wayne",
+      "affiliation": "Pamantasan ng Lungsod ng Maynila (University of the City of Manila)"
+    }
+  ],
+  "keywords": [
+    "dental clinic",
+    "appointment scheduling",
+    "attendance tracking",
+    "web application",
+    "Next.js",
+    "TypeScript",
+    "MySQL"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/thanreiz/dentalclinic",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}

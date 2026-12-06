@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Molar & Co.: Appointment Scheduling and Attendance Tracking for a Small Dental Clinic"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/thanreiz/dentalclinic"
+url: "https://molarandco.vercel.app"
+authors:
+  - family-names: Baltazar
+    given-names: Ethan Dreiz
+    affiliation: "Pamantasan ng Lungsod ng Maynila (University of the City of Manila)"
+  - family-names: Gusto
+    given-names: Leeian Zedric
+    affiliation: "Pamantasan ng Lungsod ng Maynila (University of the City of Manila)"
+  - family-names: Intes
+    given-names: Ludivic Rhiane
+    affiliation: "Pamantasan ng Lungsod ng Maynila (University of the City of Manila)"
+  - family-names: Leal
+    given-names: Wayne
+    affiliation: "Pamantasan ng Lungsod ng Maynila (University of the City of Manila)"
