@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 1060" width="1700" height="1060" font-family="Times New Roman, Times, serif">
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#000"/></marker></defs>
+<rect width="1700" height="1060" fill="#fff"/>
+<text x="280.0" y="38" font-size="28" text-anchor="middle" font-weight="bold" fill="#000">INPUT</text>
+<rect x="30" y="60" width="500" height="820" rx="0" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="850.0" y="38" font-size="28" text-anchor="middle" font-weight="bold" fill="#000">PROCESS</text>
+<rect x="610" y="60" width="480" height="820" rx="0" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="1420.0" y="38" font-size="28" text-anchor="middle" font-weight="bold" fill="#000">OUTPUT</text>
+<rect x="1170" y="60" width="500" height="820" rx="0" fill="#fff" stroke="#000" stroke-width="2"/>
+<rect x="45" y="75" width="470" height="287" rx="0" fill="#f0f0f0" stroke="#000" stroke-width="1.2"/>
+<text x="60" y="105" font-size="22" text-anchor="start" font-weight="bold" fill="#000">System Requirements</text>
+<text x="60" y="135" font-size="21" text-anchor="start" fill="#000">Hardware</text>
+<text x="60" y="162" font-size="21" text-anchor="start" fill="#000">• Laptop or desktop computer</text>
+<text x="60" y="189" font-size="21" text-anchor="start" fill="#000">• Smartphone for testing</text>
+<text x="60" y="216" font-size="21" text-anchor="start" fill="#000">• Internet connection</text>
+<text x="60" y="243" font-size="21" text-anchor="start" fill="#000">Software</text>
+<text x="60" y="270" font-size="21" text-anchor="start" fill="#000">• Next.js, React, TypeScript</text>
+<text x="60" y="297" font-size="21" text-anchor="start" fill="#000">• Tailwind CSS, MySQL 8, Node.js</text>
+<text x="60" y="324" font-size="21" text-anchor="start" fill="#000">• Meta Messenger Platform</text>
+<text x="60" y="351" font-size="21" text-anchor="start" fill="#000">• Email service, Git and GitHub</text>
+<rect x="45" y="372" width="470" height="125" rx="0" fill="#f0f0f0" stroke="#000" stroke-width="1.2"/>
+<text x="60" y="402" font-size="22" text-anchor="start" font-weight="bold" fill="#000">Knowledge</text>
+<text x="60" y="432" font-size="21" text-anchor="start" fill="#000">• Reviewed literature and studies</text>
+<text x="60" y="459" font-size="21" text-anchor="start" fill="#000">• Agile methodology</text>
+<text x="60" y="486" font-size="21" text-anchor="start" fill="#000">• Web development with Next.js and SQL</text>
+<rect x="45" y="507" width="470" height="98" rx="0" fill="#f0f0f0" stroke="#000" stroke-width="1.2"/>
+<text x="60" y="537" font-size="22" text-anchor="start" font-weight="bold" fill="#000">Product Requirements Document</text>
+<text x="60" y="567" font-size="21" text-anchor="start" fill="#000">• Functional and non-functional requirements</text>
+<text x="60" y="594" font-size="21" text-anchor="start" fill="#000">• Booking rules, scope, and limitations</text>
+<rect x="45" y="615" width="470" height="98" rx="0" fill="#f0f0f0" stroke="#000" stroke-width="1.2"/>
+<text x="60" y="645" font-size="22" text-anchor="start" font-weight="bold" fill="#000">Other Related Documentation</text>
+<text x="60" y="675" font-size="21" text-anchor="start" fill="#000">• Problem statement and objectives</text>
+<text x="60" y="702" font-size="21" text-anchor="start" fill="#000">• API contracts and design decisions</text>
+<rect x="45" y="723" width="470" height="98" rx="0" fill="#f0f0f0" stroke="#000" stroke-width="1.2"/>
+<text x="60" y="753" font-size="22" text-anchor="start" font-weight="bold" fill="#000">Data</text>
+<text x="60" y="783" font-size="21" text-anchor="start" fill="#000">• Patients, dentists, dentist schedules</text>
+<text x="60" y="810" font-size="21" text-anchor="start" fill="#000">• Services, chairs, and appointments</text>
+<rect x="635" y="75" width="430" height="34" rx="0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="850.0" y="99" font-size="21" text-anchor="middle" font-weight="bold" fill="#000">Agile Development, Iterations 0 to 6</text>
+<rect x="680" y="145" width="290" height="56" rx="8" fill="#f0f0f0" stroke="#000" stroke-width="1.5"/>
+<text x="825.0" y="181" font-size="23" text-anchor="middle" fill="#000">Analysis</text>
+<path d="M825.0,201 V235" fill="none" stroke="#000" stroke-width="1.8" marker-end="url(#ar)"/>
+<rect x="680" y="235" width="290" height="56" rx="8" fill="#f0f0f0" stroke="#000" stroke-width="1.5"/>
+<text x="825.0" y="271" font-size="23" text-anchor="middle" fill="#000">Design</text>
+<path d="M825.0,291 V325" fill="none" stroke="#000" stroke-width="1.8" marker-end="url(#ar)"/>
+<rect x="680" y="325" width="290" height="56" rx="8" fill="#f0f0f0" stroke="#000" stroke-width="1.5"/>
+<text x="825.0" y="361" font-size="23" text-anchor="middle" fill="#000">Implementation</text>
+<path d="M825.0,381 V415" fill="none" stroke="#000" stroke-width="1.8" marker-end="url(#ar)"/>
+<rect x="680" y="415" width="290" height="56" rx="8" fill="#f0f0f0" stroke="#000" stroke-width="1.5"/>
+<text x="825.0" y="451" font-size="23" text-anchor="middle" fill="#000">Testing</text>
+<path d="M825.0,471 V505" fill="none" stroke="#000" stroke-width="1.8" marker-end="url(#ar)"/>
+<rect x="680" y="505" width="290" height="56" rx="8" fill="#f0f0f0" stroke="#000" stroke-width="1.5"/>
+<text x="825.0" y="541" font-size="23" text-anchor="middle" fill="#000">Review and Maintenance</text>
+<path d="M970,533.0 H1015 V173.0 H972" fill="none" stroke="#000" stroke-width="1.8" marker-end="url(#ar)"/>
+<text transform="translate(1045,353.0) rotate(90)" font-size="20" text-anchor="middle" fill="#000">Next iteration</text>
+<text x="640" y="606" font-size="22" text-anchor="start" font-weight="bold" fill="#000">Iterations</text>
+<text x="640" y="636" font-size="20" text-anchor="start" fill="#000">0  Planning and problem definition</text>
+<text x="640" y="663" font-size="20" text-anchor="start" fill="#000">1  Requirements and literature</text>
+<text x="640" y="690" font-size="20" text-anchor="start" fill="#000">2  System design</text>
+<text x="640" y="717" font-size="20" text-anchor="start" fill="#000">3  Appointments, schedule, patient records</text>
+<text x="640" y="744" font-size="20" text-anchor="start" fill="#000">4  Notifications and attendance reports</text>
+<text x="640" y="771" font-size="20" text-anchor="start" fill="#000">5  Messenger bot, notices, and QA fixes</text>
+<text x="640" y="798" font-size="20" text-anchor="start" fill="#000">6  Final review and compiled paper</text>
+<rect x="1185" y="75" width="470" height="120" rx="0" fill="#fff" stroke="#000" stroke-width="2.5"/>
+<text x="1420.0" y="115" font-size="32" text-anchor="middle" font-weight="bold" fill="#000">Molar &amp; Co.</text>
+<text x="1420.0" y="146" font-size="20" text-anchor="middle" fill="#000">A Web-Based Appointment Scheduling and</text>
+<text x="1420.0" y="170" font-size="20" text-anchor="middle" fill="#000">Attendance Tracking System for a Small Dental Clinic</text>
+<rect x="1185" y="210" width="470" height="233" rx="0" fill="#f0f0f0" stroke="#000" stroke-width="1.2"/>
+<text x="1200" y="240" font-size="22" text-anchor="start" font-weight="bold" fill="#000">System Modules</text>
+<text x="1200" y="270" font-size="21" text-anchor="start" fill="#000">• Online appointment request form</text>
+<text x="1200" y="297" font-size="21" text-anchor="start" fill="#000">• Staff booking with overlap check</text>
+<text x="1200" y="324" font-size="21" text-anchor="start" fill="#000">• Schedule dashboard</text>
+<text x="1200" y="351" font-size="21" text-anchor="start" fill="#000">• Patient records and visit history</text>
+<text x="1200" y="378" font-size="21" text-anchor="start" fill="#000">• Messenger booking bot</text>
+<text x="1200" y="405" font-size="21" text-anchor="start" fill="#000">• Email and Messenger notifications</text>
+<text x="1200" y="432" font-size="21" text-anchor="start" fill="#000">• Attendance reports</text>
+<rect x="1185" y="453" width="470" height="98" rx="0" fill="#f0f0f0" stroke="#000" stroke-width="1.2"/>
+<text x="1200" y="483" font-size="22" text-anchor="start" font-weight="bold" fill="#000">Documentation</text>
+<text x="1200" y="513" font-size="21" text-anchor="start" fill="#000">• Chapters 1 to 3 and appendices</text>
+<text x="1200" y="540" font-size="21" text-anchor="start" fill="#000">• ERD, DFDs, flowchart, screen layouts</text>
+<rect x="1185" y="561" width="470" height="71" rx="0" fill="#f0f0f0" stroke="#000" stroke-width="1.2"/>
+<text x="1200" y="591" font-size="22" text-anchor="start" font-weight="bold" fill="#000">Test Results</text>
+<text x="1200" y="621" font-size="21" text-anchor="start" fill="#000">• Developer testing against requirements</text>
+<rect x="1185" y="642" width="470" height="71" rx="0" fill="#f0f0f0" stroke="#000" stroke-width="1.2"/>
+<text x="1200" y="672" font-size="22" text-anchor="start" font-weight="bold" fill="#000">Working Increment</text>
+<text x="1200" y="702" font-size="21" text-anchor="start" fill="#000">• Reviewed each iteration, then fed back</text>
+<path d="M530,470.0 H607" fill="none" stroke="#000" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1090,470.0 H1167" fill="none" stroke="#000" stroke-width="1.8" marker-end="url(#ar)"/>
+<path d="M1420.0,880 V950 H280.0 V883" fill="none" stroke="#000" stroke-width="1.8" stroke-dasharray="8 6" marker-end="url(#ar)"/>
+<rect x="590.0" y="930" width="520" height="34" fill="#fff"/>
+<text x="850.0" y="955" font-size="21" text-anchor="middle" fill="#000">Feedback: each reviewed increment refines the next iteration</text>
+</svg>
